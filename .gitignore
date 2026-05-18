@@ -1,0 +1,53 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# CAD intermediates and lock files
+*.bak
+*.lock
+*.lck
+*.tmp
+*.~*
+trail.txt.*
+std.out.*
+*.prt.[0-9]*
+*.asm.[0-9]*
+*.drw.[0-9]*
+
+# SolidWorks / Creo backups
+*.SLDPRT~
+*.SLDASM~
+*.SLDDRW~
+
+# FANUC backup files
+*.bak
+*.BAK
+
+# Build / temp output
+build/
+dist/
+out/
+tmp/
+*.log
+
+# Secrets — never commit these
+.env
+.env.*
+*.key
+*.pem
+credentials.json
